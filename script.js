@@ -10,7 +10,7 @@ function startGame() {
   gameScreen.classList.remove("hidden");
 
   score = 0;
-  lives = 5;
+  lives = 3;
   isGameActive = true;
 
   updateUI() ;
